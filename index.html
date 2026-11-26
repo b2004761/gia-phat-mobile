@@ -820,6 +820,36 @@ footer{padding-bottom:calc(110px + env(safe-area-inset-bottom))}
 @media(max-height:480px) and (orientation:landscape){.sec{padding:44px 0}.hero .wrap{padding-top:28px;padding-bottom:36px}}
 @media(hover:none){.pcard:hover,.sec:not(.dark-sec) :is(.svc,.why,.war,.promo-card,.store,.rev,.fb-card):hover{transform:none}}
 </style>
+<style id="glow-up-fix">
+/* ===== v11: sửa xuống dòng & scale ===== */
+.btn,.call,.chip,.badge,.tag,.kick,.topbar a,.hero-phones a,.stats b,.lk-price,header.site nav a,.mmenu a,.tagline{white-space:nowrap}
+.btn{max-width:none}
+header.site .nav{flex-wrap:nowrap}
+.brand{flex:0 0 auto;min-width:0}
+.brand>span{min-width:0}
+.brand small{display:block;white-space:nowrap;font-size:.62rem;letter-spacing:.12em;overflow:hidden;text-overflow:ellipsis}
+@media(min-width:1181px){header.site nav{display:flex;gap:2px;flex:1 1 auto;justify-content:center;min-width:0}}
+header.site nav a{padding:8px clamp(8px,.9vw,13px);font-size:clamp(.82rem,.7rem + .22vw,.92rem)}
+@media(max-width:1380px){.brand small{display:none}}
+@media(max-width:520px){header.site .call{display:none}}
+/* h1 hero: luôn vừa khít theo bề rộng cột */
+.hero .wrap>div:first-child{container-type:inline-size;min-width:0}
+.hero h1{font-size:clamp(1.2rem,9cqi,4.1rem);white-space:nowrap;text-wrap:nowrap;line-height:1.08}
+.hero h1 em{display:inline-block;padding:.04em 0}
+.hero .tagline{max-width:100%;overflow:hidden;text-overflow:ellipsis;font-size:clamp(.62rem,.55rem + .25vw,.74rem);letter-spacing:.12em}
+/* số điện thoại hero gọn trên mobile */
+@media(max-width:900px){
+ .hero-phones{display:flex;flex-wrap:wrap;gap:8px}
+ .hero-phones span{flex:0 0 100%}
+ .hero-phones a{flex:1 1 calc(50% - 4px);justify-content:center;padding-inline:10px;font-size:.9rem}
+ .hero-phones a:first-of-type{flex-basis:100%}
+}
+.topbar .phones{flex-wrap:nowrap}
+@media(max-width:420px){.topbar a{font-size:.74rem}.topbar .phones{gap:10px}}
+@media(max-width:640px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.pcard .acts{grid-template-columns:1fr}.pcard .pb{padding:12px;gap:6px}.pcard h3{font-size:.92rem}.pcard .spec{font-size:.78rem}.pcard .ph{aspect-ratio:1/.9}.pcard .btn-sm{padding:9px 10px;font-size:.82rem}}
+.stats b{white-space:normal}
+</style>
+
 
 
 
