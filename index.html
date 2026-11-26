@@ -860,7 +860,7 @@ header.site nav a{padding:8px clamp(8px,.9vw,13px);font-size:clamp(.82rem,.7rem 
 a,button,select,input,label{touch-action:manipulation}
 html{-webkit-tap-highlight-color:rgba(255,200,0,.25)}
 /* hiệu năng: bỏ qua render mục ngoài màn hình */
-.sec:not(#san-pham),footer{content-visibility:auto;contain-intrinsic-size:auto 900px}
+
 /* mục menu đang xem */
 header.site nav a.is-active{background:var(--yel-pale);color:var(--ink)}
 header.site nav a.is-active::after{width:44%;left:28%}
@@ -874,7 +874,7 @@ header.site nav a.is-active::after{width:44%;left:28%}
 /* trạng thái nút bị khoá */
 .btn[disabled],button:disabled{opacity:.55;cursor:not-allowed;filter:grayscale(.3)}
 /* in ấn */
-@media print{.topbar,header.site,.fabs,.fab,.progress,.brand-strip,.scrim,.drawer,.toast,.hero-vis,.admin-sec{display:none!important}.hero,.dark-sec,footer{background:#fff!important;color:#000!important}.hero h1,.hero .lead,.stats b{color:#000!important;-webkit-text-fill-color:#000!important}.sec{padding:24px 0!important;content-visibility:visible}}
+@media print{.topbar,header.site,.fabs,.fab,.progress,.brand-strip,.scrim,.drawer,.toast,.hero-vis,.admin-sec{display:none!important}.hero,.dark-sec,footer{background:#fff!important;color:#000!important}.hero h1,.hero .lead,.stats b{color:#000!important;-webkit-text-fill-color:#000!important}.sec{padding:24px 0!important}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero .wrap::before,.hero .wrap::after,.hero::before,.hero-chip,.hero-vis .frame{animation:none!important}.reveal{transition:none}}
 </style>
 <style id="glow-up-modal">
@@ -900,6 +900,29 @@ header.site nav a.is-active::after{width:44%;left:28%}
 }
 @media(max-height:520px) and (orientation:landscape){.modal .inner{grid-template-columns:1fr 1.2fr}.modal .inner>img{aspect-ratio:auto;max-height:none}}
 </style>
+<style id="glow-up-ux">
+/* ===== v14: vùng chạm & chữ dễ đọc cho cả PC và mobile ===== */
+.dots button{position:relative}
+.dots button::after{content:"";position:absolute;inset:-14px -6px}
+.hero .tagline{font-size:clamp(.68rem,.6rem + .25vw,.76rem)}
+.hero-lookup a{display:inline-flex;align-items:center;min-height:44px}
+.price-contact,.lk-price,.sp,.pcard .contact-line a{display:inline-flex;align-items:center;min-height:40px}
+.topbar a{display:inline-flex;align-items:center;min-height:36px}
+footer li a,footer p a,footer .f-phones a{display:inline-flex;align-items:center;min-height:38px}
+.countdown .cd-box span{font-size:.74rem}
+a[href^="tel:"]{white-space:nowrap}
+@media(max-width:700px){.why-grid,.war-grid{grid-template-columns:1fr}.track-form{display:flex;flex-direction:column;gap:10px}.track-form input{width:100%}.track-form .btn{width:100%}}
+@media(min-width:1181px){header.site nav a{min-height:42px;display:inline-flex;align-items:center}}
+@media(max-width:700px){
+ .topbar .wrap{padding-top:2px;padding-bottom:2px}
+ .btn{min-height:48px}
+ .chip{min-height:44px}
+ .mmenu a{min-height:48px;display:flex;align-items:center}
+ .pcard .contact-line{flex-wrap:wrap}
+ select,input,textarea{font-size:16px!important} /* chặn iOS tự phóng to khi chạm vào ô nhập */
+}
+</style>
+
 
 
 
